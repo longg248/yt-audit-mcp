@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "defaultDemoChannel": "@devcraft-studio",
+  "defaultCompetitorChannel": "@shipfast-labs",
+  "channels": [
+    {
+      "channelId": "UCDevCraftStudioDemo0001",
+      "handle": "@devcraft-studio",
+      "title": "DevCraft Studio",
+      "aliases": [
+        "@devcraft-studio",
+        "devcraft-studio",
+        "UCDevCraftStudioDemo0001",
+        "UC_SELF_DEMO_001"
+      ],
+      "file": "channels/UCDevCraftStudioDemo0001.json"
+    },
+    {
+      "channelId": "UCShipFastLabsDemo000002",
+      "handle": "@shipfast-labs",
+      "title": "ShipFast Labs",
+      "aliases": [
+        "@shipfast-labs",
+        "shipfast-labs",
+        "UCShipFastLabsDemo000002",
+        "UC_COMP_DEMO_002"
+      ],
+      "file": "channels/UCShipFastLabsDemo000002.json"
+    }
+  ],
+  "videoToChannel": {
+    "SelfVid0001": "UCDevCraftStudioDemo0001",
+    "SelfShrt001": "UCDevCraftStudioDemo0001",
+    "SelfShrt002": "UCDevCraftStudioDemo0001",
+    "SelfVid0002": "UCDevCraftStudioDemo0001",
+    "SelfShrt003": "UCDevCraftStudioDemo0001",
+    "SelfVid0003": "UCDevCraftStudioDemo0001",
+    "SelfShrt004": "UCDevCraftStudioDemo0001",
+    "SelfVid0004": "UCDevCraftStudioDemo0001",
+    "SelfVid0005": "UCDevCraftStudioDemo0001",
+    "SelfVid0006": "UCDevCraftStudioDemo0001",
+    "CompVid0001": "UCShipFastLabsDemo000002",
+    "CompShrt001": "UCShipFastLabsDemo000002",
+    "CompVid0002": "UCShipFastLabsDemo000002",
+    "CompShrt002": "UCShipFastLabsDemo000002",
+    "CompVid0003": "UCShipFastLabsDemo000002",
+    "CompShrt003": "UCShipFastLabsDemo000002",
+    "CompVid0004": "UCShipFastLabsDemo000002",
+    "CompShrt004": "UCShipFastLabsDemo000002",
+    "CompVid0005": "UCShipFastLabsDemo000002",
+    "CompVid0006": "UCShipFastLabsDemo000002"
+  }
+}

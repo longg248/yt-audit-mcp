@@ -1,0 +1,342 @@
+{
+  "channel": {
+    "channelId": "UCDevCraftStudioDemo0001",
+    "title": "DevCraft Studio",
+    "handle": "@devcraft-studio",
+    "url": "https://www.youtube.com/@devcraft-studio",
+    "description": "Practical TypeScript, AI developer workflows, and backend architecture tutorials for shipping cleaner software.",
+    "subscriberCount": 48200,
+    "videoCount": 94,
+    "viewCount": 3120000,
+    "uploadsPlaylistId": "UUDevCraftStudioDemo0001",
+    "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0001/hqdefault.jpg",
+    "mode": "fixture",
+    "warnings": []
+  },
+  "videos": [
+    {
+      "videoId": "SelfVid0001",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "5 VS Code AI Workflows That Cut My Debugging Time in Half",
+      "url": "https://www.youtube.com/watch?v=SelfVid0001",
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "durationSeconds": 550,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 11550,
+      "likeCount": 370,
+      "commentCount": 42,
+      "description": "In this video I walk through five VS Code AI workflows I use for debugging TypeScript services.\n\n0:00 Channel Update\n2:15 Workflow 1: Log Summarizer\n5:40 Workflow 2: Breakpoint Agent\n7:20 Workflow 3: Git Bisect Prompt\n8:10 Workflows 4 & 5 + Wrap Up",
+      "tags": [
+        "vscode",
+        "ai coding",
+        "debugging",
+        "typescript",
+        "developer productivity"
+      ],
+      "hashtags": [
+        "#vscode",
+        "#typescript",
+        "#debugging"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0001/maxresdefault.jpg",
+      "chapters": [
+        {
+          "title": "Channel Update",
+          "startSeconds": 0
+        },
+        {
+          "title": "Workflow 1: Log Summarizer",
+          "startSeconds": 135
+        },
+        {
+          "title": "Workflow 2: Breakpoint Agent",
+          "startSeconds": 340
+        },
+        {
+          "title": "Workflow 3: Git Bisect Prompt",
+          "startSeconds": 440
+        },
+        {
+          "title": "Workflows 4 & 5 + Wrap Up",
+          "startSeconds": 490
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfShrt001",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "My TypeScript Config Tip #shorts #coding #viral #fyp #trending #developer #programming",
+      "url": "https://www.youtube.com/shorts/SelfShrt001",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "durationSeconds": 48,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 6240,
+      "likeCount": 180,
+      "commentCount": 11,
+      "description": "A quick TypeScript tsconfig tip I wanted to share today! #shorts #coding #viral #fyp #trending #developer #programming",
+      "tags": [
+        "typescript",
+        "shorts",
+        "tsconfig",
+        "coding"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#coding",
+        "#viral",
+        "#fyp",
+        "#trending",
+        "#developer",
+        "#programming"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfShrt001/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfShrt002",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "Stop Using console.log for Nested Objects",
+      "url": "https://www.youtube.com/shorts/SelfShrt002",
+      "publishedAt": "2026-12-12T17:00:00Z",
+      "durationSeconds": 38,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 13000,
+      "likeCount": 520,
+      "commentCount": 39,
+      "description": "Use console.dir with depth: null instead of truncated logs. #javascript #typescript #shorts",
+      "tags": [
+        "javascript",
+        "typescript",
+        "debugging"
+      ],
+      "hashtags": [
+        "#javascript",
+        "#typescript",
+        "#shorts"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfShrt002/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfVid0002",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "TypeScript 5.8 Features Every Backend Dev Should Use",
+      "url": "https://www.youtube.com/watch?v=SelfVid0002",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "durationSeconds": 450,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 21000,
+      "likeCount": 1050,
+      "commentCount": 115,
+      "description": "Practical walkthrough of TypeScript 5.8 compiler flags and type-narrowing upgrades.",
+      "tags": [
+        "typescript",
+        "backend",
+        "nodejs"
+      ],
+      "hashtags": [
+        "#typescript",
+        "#nodejs"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0002/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfShrt003",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "One tsconfig Flag That Catches Null Bugs",
+      "url": "https://www.youtube.com/shorts/SelfShrt003",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "durationSeconds": 42,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 11800,
+      "likeCount": 448,
+      "commentCount": 32,
+      "description": "Turn on noUncheckedIndexedAccess before your next prod deploy. #typescript #coding #shorts",
+      "tags": [
+        "typescript",
+        "tsconfig"
+      ],
+      "hashtags": [
+        "#typescript",
+        "#coding",
+        "#shorts"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfShrt003/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfVid0003",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "Stop Writing Messy Zod Schemas — 4 Clean Patterns",
+      "url": "https://www.youtube.com/watch?v=SelfVid0003",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "durationSeconds": 470,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 19400,
+      "likeCount": 931,
+      "commentCount": 102,
+      "description": "Four composable Zod validation patterns for TypeScript APIs and MCP servers.",
+      "tags": [
+        "zod",
+        "typescript",
+        "validation"
+      ],
+      "hashtags": [
+        "#zod",
+        "#typescript"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0003/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfShrt004",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "Why Your Async Map Loop Fails Silently",
+      "url": "https://www.youtube.com/shorts/SelfShrt004",
+      "publishedAt": "2026-11-26T17:00:00Z",
+      "durationSeconds": 35,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 14500,
+      "likeCount": 609,
+      "commentCount": 46,
+      "description": "Promise.all vs for-of when awaiting inside array loops. #javascript #async #shorts",
+      "tags": [
+        "javascript",
+        "async"
+      ],
+      "hashtags": [
+        "#javascript",
+        "#async",
+        "#shorts"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfShrt004/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfVid0004",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "How I Structured a Production MCP Server in 15 Minutes",
+      "url": "https://www.youtube.com/watch?v=SelfVid0004",
+      "publishedAt": "2026-11-22T15:00:00Z",
+      "durationSeconds": 430,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 24800,
+      "likeCount": 1290,
+      "commentCount": 148,
+      "description": "Clean architecture for Model Context Protocol servers in TypeScript.",
+      "tags": [
+        "mcp",
+        "typescript",
+        "ai"
+      ],
+      "hashtags": [
+        "#mcp",
+        "#typescript"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0004/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfVid0005",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "Docker Compose Mistakes Slowing Down Your Local Builds",
+      "url": "https://www.youtube.com/watch?v=SelfVid0005",
+      "publishedAt": "2026-11-12T15:00:00Z",
+      "durationSeconds": 480,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 22600,
+      "likeCount": 1085,
+      "commentCount": 120,
+      "description": "Cache mounts, layer ordering, and volume fixes for faster Docker builds.",
+      "tags": [
+        "docker",
+        "devops"
+      ],
+      "hashtags": [
+        "#docker",
+        "#devops"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0005/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "SelfVid0006",
+      "channelId": "UCDevCraftStudioDemo0001",
+      "channelTitle": "DevCraft Studio",
+      "channelHandle": "@devcraft-studio",
+      "title": "PostgreSQL Indexing Explained With Real Query Plans",
+      "url": "https://www.youtube.com/watch?v=SelfVid0006",
+      "publishedAt": "2026-11-03T15:00:00Z",
+      "durationSeconds": 420,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 18500,
+      "likeCount": 870,
+      "commentCount": 92,
+      "description": "Reading EXPLAIN ANALYZE output and designing composite indexes that stick.",
+      "tags": [
+        "postgresql",
+        "databases",
+        "sql"
+      ],
+      "hashtags": [
+        "#postgresql",
+        "#sql"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SelfVid0006/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    }
+  ]
+}

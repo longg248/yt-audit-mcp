@@ -1,0 +1,341 @@
+{
+  "channel": {
+    "channelId": "UCShipFastLabsDemo000002",
+    "title": "ShipFast Labs",
+    "handle": "@shipfast-labs",
+    "url": "https://www.youtube.com/@shipfast-labs",
+    "description": "High-velocity AI coding workflows, debugging playbooks, and production TypeScript benchmarks.",
+    "subscriberCount": 112000,
+    "videoCount": 128,
+    "viewCount": 8450000,
+    "uploadsPlaylistId": "UUShipFastLabsDemo000002",
+    "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0001/hqdefault.jpg",
+    "mode": "fixture",
+    "warnings": []
+  },
+  "videos": [
+    {
+      "videoId": "CompVid0001",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "7 AI Debugging Prompts That Fixed 90% of Our Prod Bugs (Live Demo)",
+      "url": "https://www.youtube.com/watch?v=CompVid0001",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "durationSeconds": 420,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 76000,
+      "likeCount": 4408,
+      "commentCount": 532,
+      "description": "Live teardown of 7 production debugging prompts we run daily on TypeScript services.\n\n0:00 The 6-Hour Prod Bug\n0:35 Prompt 1: Stack Trace Isolator\n1:45 Prompt 2: Minimal Repro Generator\n3:10 Prompt 3: Async Race Replay\n4:25 Prompts 4 & 5: Diff Bisector & Guard Assertions\n5:35 Prompts 6 & 7: Memory Diff & Fix Verifier",
+      "tags": [
+        "ai debugging",
+        "prompts",
+        "typescript",
+        "production bugs",
+        "developer tools"
+      ],
+      "hashtags": [
+        "#aidebugging",
+        "#typescript",
+        "#coding"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0001/maxresdefault.jpg",
+      "chapters": [
+        {
+          "title": "The 6-Hour Prod Bug",
+          "startSeconds": 0
+        },
+        {
+          "title": "Prompt 1: Stack Trace Isolator",
+          "startSeconds": 35
+        },
+        {
+          "title": "Prompt 2: Minimal Repro Generator",
+          "startSeconds": 105
+        },
+        {
+          "title": "Prompt 3: Async Race Replay",
+          "startSeconds": 190
+        },
+        {
+          "title": "Prompts 4 & 5: Diff Bisector & Guard Assertions",
+          "startSeconds": 265
+        },
+        {
+          "title": "Prompts 6 & 7: Memory Diff & Fix Verifier",
+          "startSeconds": 335
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "videoId": "CompShrt001",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "Stop Debugging Async Bugs Manually (3-Second Fix)",
+      "url": "https://www.youtube.com/shorts/CompShrt001",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "durationSeconds": 34,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 58800,
+      "likeCount": 3410,
+      "commentCount": 294,
+      "description": "Tap the related video below for all 7 production AI debugging prompts. #typescript #debugging #coding",
+      "tags": [
+        "typescript",
+        "debugging",
+        "ai coding",
+        "shorts"
+      ],
+      "hashtags": [
+        "#typescript",
+        "#debugging",
+        "#coding"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompShrt001/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompVid0002",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "Why Most AI Code Reviews Waste Time (And the Fix)",
+      "url": "https://www.youtube.com/watch?v=CompVid0002",
+      "publishedAt": "2026-12-14T16:00:00Z",
+      "durationSeconds": 405,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 42000,
+      "likeCount": 2184,
+      "commentCount": 252,
+      "description": "How to cut noisy AI PR comments by 80% with scoped diff rules.",
+      "tags": [
+        "code review",
+        "ai",
+        "engineering"
+      ],
+      "hashtags": [
+        "#codereview",
+        "#ai"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0002/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompShrt002",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "Why Your AI Prompts Give Mediocre Code",
+      "url": "https://www.youtube.com/shorts/CompShrt002",
+      "publishedAt": "2026-12-13T18:00:00Z",
+      "durationSeconds": 31,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 28000,
+      "likeCount": 1344,
+      "commentCount": 112,
+      "description": "Give constraints and failure cases first. #aicoding #prompts #coding",
+      "tags": [
+        "aicoding",
+        "prompts"
+      ],
+      "hashtags": [
+        "#aicoding",
+        "#prompts",
+        "#coding"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompShrt002/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompVid0003",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "Build a Local RAG Pipeline in 10 Minutes [Zero Frameworks]",
+      "url": "https://www.youtube.com/watch?v=CompVid0003",
+      "publishedAt": "2026-12-07T16:00:00Z",
+      "durationSeconds": 430,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 38000,
+      "likeCount": 1900,
+      "commentCount": 220,
+      "description": "Clean SQLite + embeddings RAG pipeline without heavy dependencies.",
+      "tags": [
+        "rag",
+        "ai",
+        "typescript"
+      ],
+      "hashtags": [
+        "#rag",
+        "#typescript"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0003/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompShrt003",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "1 Git Command That Saves Broken Branches",
+      "url": "https://www.youtube.com/shorts/CompShrt003",
+      "publishedAt": "2026-12-06T18:00:00Z",
+      "durationSeconds": 29,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 25500,
+      "likeCount": 1199,
+      "commentCount": 97,
+      "description": "Stop panicking after a bad rebase—use git reflog. #git #coding #devtools",
+      "tags": [
+        "git",
+        "devtools"
+      ],
+      "hashtags": [
+        "#git",
+        "#coding",
+        "#devtools"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompShrt003/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompVid0004",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "5 Monorepo Mistakes Killing Your CI Speed",
+      "url": "https://www.youtube.com/watch?v=CompVid0004",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "durationSeconds": 410,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 40000,
+      "likeCount": 2040,
+      "commentCount": 240,
+      "description": "Remote caching and affected-graph fixes that cut CI runs from 18m to 3m.",
+      "tags": [
+        "monorepo",
+        "ci",
+        "devops"
+      ],
+      "hashtags": [
+        "#monorepo",
+        "#ci"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0004/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompShrt004",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "Fix Slow Docker Builds in 10 Seconds",
+      "url": "https://www.youtube.com/shorts/CompShrt004",
+      "publishedAt": "2026-11-28T18:00:00Z",
+      "durationSeconds": 36,
+      "videoFormat": "short",
+      "isShort": true,
+      "shortsDetectionReason": "shorts_url",
+      "viewCount": 31000,
+      "likeCount": 1550,
+      "commentCount": 130,
+      "description": "Copy package.json before your source code! #docker #devops #coding",
+      "tags": [
+        "docker",
+        "devops"
+      ],
+      "hashtags": [
+        "#docker",
+        "#devops",
+        "#coding"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompShrt004/hqdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompVid0005",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "MCP Servers Explained: 3 Real Workflows I Use Daily",
+      "url": "https://www.youtube.com/watch?v=CompVid0005",
+      "publishedAt": "2026-11-23T16:00:00Z",
+      "durationSeconds": 440,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 45000,
+      "likeCount": 2430,
+      "commentCount": 288,
+      "description": "Real daily MCP workflows for GitHub triage, SQL queries, and doc audits.",
+      "tags": [
+        "mcp",
+        "ai",
+        "automation"
+      ],
+      "hashtags": [
+        "#mcp",
+        "#ai"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0005/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    },
+    {
+      "videoId": "CompVid0006",
+      "channelId": "UCShipFastLabsDemo000002",
+      "channelTitle": "ShipFast Labs",
+      "channelHandle": "@shipfast-labs",
+      "title": "TypeScript Performance Hacks Nobody Talks About",
+      "url": "https://www.youtube.com/watch?v=CompVid0006",
+      "publishedAt": "2026-11-16T16:00:00Z",
+      "durationSeconds": 390,
+      "videoFormat": "long_form",
+      "isShort": false,
+      "viewCount": 35000,
+      "likeCount": 1715,
+      "commentCount": 196,
+      "description": "Speed up tsc type-checking by 4x on large TypeScript repos.",
+      "tags": [
+        "typescript",
+        "performance"
+      ],
+      "hashtags": [
+        "#typescript",
+        "#performance"
+      ],
+      "categoryId": "28",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CompVid0006/maxresdefault.jpg",
+      "chapters": [],
+      "warnings": []
+    }
+  ]
+}
